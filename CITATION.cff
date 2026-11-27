@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite the associated research manuscript when using this repository."
+title: "Nitrogen Adsorption Fingerprints for Hydrogen Uptake Prediction: Research Code and Evaluation Data"
+type: software
+repository-code: "https://github.com/ujo902/N2-Fingerprint-H2-Adsorption"
+license: MIT
+abstract: "Research code and saved-output verification for hydrogen adsorption prediction from nitrogen adsorption fingerprints."

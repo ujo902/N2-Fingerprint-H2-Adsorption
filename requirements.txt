@@ -1,0 +1,17 @@
+# Compatible ranges; these versions are not a frozen tested environment.
+# Run in a clean Python 3.11 environment; pin a lockfile after verifying a complete rerun.
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+matplotlib
+seaborn
+joblib
+shap
+pygaps
+requests
+pypdf
+Pillow
+jupyterlab
+ipykernel
